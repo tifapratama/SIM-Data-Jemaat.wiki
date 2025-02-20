@@ -1,17 +1,13 @@
 Welcome to the SIM-Data-Jemaat wiki!
 
-# markdown wiki template
+# Wiki SIM Data Jemaat
 
-This is a template to be cloned to quickly set up a repository for keeping documentation in [Markdown](https://en.wikipedia.org/wiki/Markdown).
+SIM Data Jemaat adalah aplikasi open source yang dapat digunakan untuk Mengelola Data Jemaat pada suatu Gereja.
 
-Specifically, it arranges how image files are handled.
-
-Additionally, it provides some handy settings for VS Code users.
-
-You may remove `.markdown-wiki-template` directory if you don't need this documentation.
 
 **Table of content:**
 
+- [Prerequisites](#prerequisites)
 - [Prerequisites](#prerequisites)
 - [Get started](#get-started)
 - [Images](#images)
@@ -26,7 +22,7 @@ You may remove `.markdown-wiki-template` directory if you don't need this docume
 
 ## Prerequisites
 
-- OS: GNU Linux / Mac (though it's not tested for Mac yet - it _**should**_ work there)
+- OS: Windows 10/11, Linux with Wine
 - `git` available on `$PATH`
 
 ## Get started
